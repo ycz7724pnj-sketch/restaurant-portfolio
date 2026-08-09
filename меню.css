@@ -1,0 +1,386 @@
+/* =========================================
+   ОБЩИЕ НАСТРОЙКИ
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #211b12 0%,
+            #0b0b0b 45%,
+            #050505 100%
+        );
+
+    color: #f5f0e6;
+
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   ОСНОВНАЯ СТРАНИЦА МЕНЮ
+========================================= */
+
+.menu-page {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 60px 30px;
+}
+
+
+/* =========================================
+   ЗАГОЛОВОК
+========================================= */
+
+h1 {
+    margin: 0;
+
+    text-align: center;
+
+    color: #d4af55;
+
+    font-size: 52px;
+
+    letter-spacing: 5px;
+
+    text-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.8),
+        0 0 20px rgba(212, 175, 85, 0.15);
+}
+
+
+/* =========================================
+   ПОДЗАГОЛОВОК
+========================================= */
+
+.subtitle {
+    text-align: center;
+
+    margin-top: 20px;
+    margin-bottom: 55px;
+
+    color: #d8d2c7;
+
+    font-size: 19px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   КАРТОЧКИ МЕНЮ
+========================================= */
+
+.menu-categories {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+
+    max-width: 1050px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   ОДНА КАРТОЧКА
+========================================= */
+
+.menu-card {
+
+    min-height: 300px;
+
+    padding: 35px 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    color: #f5f0e6;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(30, 30, 30, 0.95),
+            rgba(12, 12, 12, 0.95)
+        );
+
+    border: 1px solid #6d5728;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.4);
+
+    transition:
+        transform 0.3s,
+        border-color 0.3s,
+        box-shadow 0.3s,
+        background 0.3s;
+}
+
+
+/* =========================================
+   ЭФФЕКТ ПРИ НАВЕДЕНИИ
+========================================= */
+
+.menu-card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: #d4af55;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(40, 34, 22, 0.98),
+            rgba(15, 15, 15, 0.98)
+        );
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.65),
+        0 0 20px rgba(212, 175, 85, 0.12);
+}
+
+
+/* =========================================
+   ИКОНКИ
+========================================= */
+
+.menu-icon {
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+
+    transition: transform 0.3s;
+}
+
+
+.menu-card:hover .menu-icon {
+
+    transform:
+        scale(1.15)
+        rotate(-3deg);
+}
+
+
+/* =========================================
+   НАЗВАНИЕ КАТЕГОРИИ
+========================================= */
+
+.menu-card h2 {
+
+    margin: 5px 0 18px;
+
+    color: #d4af55;
+
+    font-size: 27px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   ОПИСАНИЕ
+========================================= */
+
+.menu-card p {
+
+    margin: 0;
+
+    max-width: 280px;
+
+    color: #d8d8d8;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   КНОПКА ВНУТРИ КАРТОЧКИ
+========================================= */
+
+.menu-card span {
+
+    margin-top: 25px;
+
+    padding: 10px 18px;
+
+    color: #d4af55;
+
+    border: 1px solid #6d5728;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+
+.menu-card:hover span {
+
+    background-color: #d4af55;
+
+    color: #0b0b0b;
+
+    border-color: #d4af55;
+}
+
+
+/* =========================================
+   КНОПКА НАЗАД
+========================================= */
+
+.back-button {
+
+    display: block;
+
+    margin: 55px auto 20px;
+
+    width: 220px;
+
+    height: 52px;
+
+    background-color: transparent;
+
+    color: #d4af55;
+
+    border: 1px solid #d4af55;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.back-button:hover {
+
+    background-color: #d4af55;
+
+    color: #0b0b0b;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+
+/* =========================================
+   ПОДВАЛ
+========================================= */
+
+footer {
+
+    margin-top: 70px;
+
+    padding-top: 25px;
+
+    border-top: 1px solid #30281b;
+
+    text-align: center;
+
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   АДАПТАЦИЯ ДЛЯ ПЛАНШЕТА
+========================================= */
+
+@media (max-width: 900px) {
+
+    .menu-categories {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    h1 {
+
+        font-size: 42px;
+    }
+}
+
+
+/* =========================================
+   АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНА
+========================================= */
+
+@media (max-width: 600px) {
+
+    .menu-page {
+
+        padding: 40px 15px;
+    }
+
+    h1 {
+
+        font-size: 32px;
+
+        letter-spacing: 3px;
+    }
+
+    .subtitle {
+
+        font-size: 16px;
+
+        margin-bottom: 35px;
+    }
+
+    .menu-categories {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .menu-card {
+
+        min-height: 270px;
+    }
+}
